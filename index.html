@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Market</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <div class="logo">CampusMarket</div>
+  <input type="text" placeholder="Search products...">
+  <div class="nav-icons">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Your Campus Marketplace</h1>
+    <p>Buy & sell everything for campus life</p>
+    <button>Start Shopping →</button>
+  </div>
+  <div class="hero-cards">
+    <div class="card">1,000+ Listings</div>
+    <div class="card">5,000+ Students</div>
+    <div class="card big">Safe & Secure</div>
+  </div>
+
+</section>
+
+
+  </div>
+
+</section>
+<!-- Products -->
+<section class="products">
+  <h2> Products</h2>
+
+  <div class="product-grid">
+
+    <div class="product">
+      <img src="I.jpeg">
+      <h3>iPhone 13</h3>
+      <p>₹28000</p>
+      <button onclick="addToCart('iPhone 13',28000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="cam.jpeg">
+      <h3>Camera</h3>
+      <p>₹12000</p>
+      <button onclick="addToCart('Camera',12000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="lapi.jpeg">
+      <h3>Laptop</h3>
+      <p>₹45000</p>
+      <button onclick="addToCart('Laptop',45000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="head.jpeg">
+      <h3>Headphones</h3>
+      <p>₹2000</p>
+      <button onclick="addToCart('Headphones',2000)">Add to Cart</button>
+    </div>
+    <div class="product">
+  <img src="wire.jpeg">
+  <h3>Wireless Mouse</h3>
+  <p>₹800</p>
+  <button onclick="addToCart('Wireless Mouse',800)">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="key.jpeg">
+  <h3>Keyboard</h3>
+  <p>₹1500</p>
+  <button onclick="addToCart('Keyboard',1500)">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="smart.jpeg">
+  <h3>Smart Watch</h3>
+  <p>₹3000</p>
+  <button onclick="addToCart('Smart Watch',3000)">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="bag.jpeg">
+  <h3>Backpack</h3>
+  <p>₹1200</p>
+  <button onclick="addToCart('Backpack',1200)">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="spek.jpeg">
+  <h3>Bluetooth Speaker</h3>
+  <p>₹2500</p>
+  <button onclick="addToCart('Bluetooth Speaker',2500)">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="power.jpeg">
+  <h3>Power Bank</h3>
+  <p>₹1800</p>
+  <button onclick="addToCart('Power Bank',1800)">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="tab.jpeg">
+  <h3>Tablet</h3>
+  <p>₹15000</p>
+  <button onclick="addToCart('Tablet',15000)">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="game.jpeg">
+  <h3>Gaming Mouse</h3>
+  <p>₹2000</p>
+  <button onclick="addToCart('Gaming Mouse',2000)">Add to Cart</button>
+</div>
+
+  </div>
+</section>
+<section class="how-order">
+  <h2>How to Order</h2>
+
+  <div class="steps">
+
+    <div class="step">
+      <span>1</span>
+      <p>Browse products and click <b>Add to Cart</b></p>
+    </div>
+
+    <div class="step">
+      <span>2</span>
+      <p>Check your items in the cart</p>
+    </div>
+
+    <div class="step">
+      <span>3</span>
+      <p>Click <b>Place Order</b> and enter details</p>
+    </div>
+
+    <div class="step">
+      <span>4</span>
+      <p>Confirm your order</p>
+    </div>
+
+    <div class="step">
+      <span>5</span>
+      <p>Get your product delivered</p>
+    </div>
+
+  </div>
+</section>
+<section class="offers">
+  <h2>Special Offers</h2>
+
+  <div class="offer-container">
+
+    <div class="offer-card">
+      <h3>50% OFF</h3>
+      <p>On Headphones</p>
+      <button onclick="applyOffer('Headphones')">Shop Now</button>
+    </div>
+
+    <div class="offer-card">
+      <h3>Buy 1 Get 1</h3>
+      <p>On Laptop</p>
+      <button onclick="applyOffer('Laptop')">Shop Now</button>
+    </div>
+
+    <div class="offer-card">
+      <h3>30% OFF</h3>
+      <p>On Power Bank</p>
+      <button onclick="applyOffer('power Bank')">Shop Now</button>
+    </div>
+
+  </div>
+</section>
+<section class="contact">
+  <h2>Contact Us</h2>
+
+  <div class="contact-container">
+
+    <div class="contact-info">
+      <p><strong>Name:</strong> Lavanya</p>
+      <p><strong>Email:</strong> lavanya@email.com</p>
+      <p><strong>Phone:</strong> +91 9876543210</p>
+      <p><strong>Location:</strong> Hyderabad, India</p>
+    </div>
+
+    <div class="contact-form">
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea placeholder="Your Message"></textarea>
+      <button>Send Message</button>
+    </div>
+
+  </div>
+</section>
+<footer class="footer">
+
+  <p class="copyright">© 2026 Campus Market</p>
+
+  <h3>Team Members</h3>
+
+  <div class="team-container">
+
+    <div class="team-card">
+      <p>Lavanya</p>
+    </div>
+
+    <div class="team-card">
+      <p>Jayanthi</p>
+    </div>
+
+    <div class="team-card">
+      <p>Pravalika</p>
+    </div>
+
+  </div>
+
+  <p><b>College:</b>MANDAVA INSTITUTE OF ENGINEERING AND TECHNOLOGY</p>
+  <p><b>Department:</b> CSE,AIML,ECE</p>
+  <p><b>Year:</b> 4TH Year</p>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

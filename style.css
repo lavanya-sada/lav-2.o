@@ -1,0 +1,328 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial;
+}
+
+/* Navbar */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  background:white;
+}
+
+.logo{
+  font-size:20px;
+  font-weight:bold;
+}
+
+header input{
+  width:40%;
+  padding:8px;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+
+/* Cart count */
+#cart-count{
+  background:red;
+  color:white;
+  padding:4px 8px;
+  border-radius:50%;
+}
+
+/* Hero */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  padding:50px;
+  color:white;
+  background:linear-gradient(135deg,#ff7e5f,#7f53ac);
+}
+
+.hero-text h1{
+  font-size:40px;
+}
+
+.hero-text p{
+  margin:15px 0;
+}
+
+.hero-text button{
+  padding:10px 20px;
+  border:none;
+  border-radius:5px;
+  background:white;
+}
+
+.hero-cards{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.card{
+  background:white;
+  color:black;
+  padding:20px;
+  border-radius:10px;
+  width:200px;
+}
+
+.big{
+  height:80px;
+}
+
+/* Products */
+.products{
+  padding:40px;
+}
+
+.product-grid{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.product{
+  width:200px;
+  padding:15px;
+  background:white;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.product:hover{
+  transform:scale(1.05);
+}
+
+.product img{
+  width:100%;
+  border-radius:10px;
+}
+
+.product button{
+  margin-top:10px;
+  padding:8px;
+  background:#ff5e62;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.product button:hover{
+  background:#ff2e4d;
+}
+.product-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap:20px;
+}
+.contact{
+  padding:50px;
+  background:#f9f9f9;
+}
+
+.contact h2{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.contact-container{
+  display:flex;
+  justify-content:space-between;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.contact-info{
+  flex:1;
+  font-size:18px;
+}
+
+.contact-form{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+}
+
+.contact-form input,
+.contact-form textarea{
+  margin-bottom:10px;
+  padding:10px;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+
+.contact-form button{
+  padding:10px;
+  background:#ff5e62;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.contact-form button:hover{
+  background:#ff2e4d;
+
+}
+footer{
+    text-align: center;
+}
+/* HOW TO ORDER SECTION */
+.how-order {
+  padding: 50px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.how-order h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+/* STEPS CONTAINER */
+.steps {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* EACH STEP CARD */
+.step {
+  background: white;
+  padding: 20px;
+  width: 180px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.step:hover {
+  transform: translateY(-5px);
+}
+
+/* NUMBER CIRCLE */
+.step span {
+  display: inline-block;
+  background: #ff4d4d;
+  color: white;
+  width: 35px;
+  height: 35px;
+  line-height: 35px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* TEXT */
+.step p {
+  font-size: 14px;
+}
+/* OFFERS SECTION */
+.offers {
+  padding: 50px 20px;
+  background: #fff0f0;
+  text-align: center;
+}
+
+.offers h2 {
+  margin-bottom: 30px;
+}
+
+/* CONTAINER */
+.offer-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.offer-card {
+  background: white;
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.offer-card:hover {
+  transform: scale(1.05);
+}
+
+/* BUTTON */
+.offer-card button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.offer-card button:hover {
+  background: #e60023;
+}
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+/* TEAM CONTAINER */
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+/* EACH CARD */
+.team-card {
+  background: #333;
+  padding: 15px 25px;
+  border-radius: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* HOVER EFFECT 🔥 */
+.team-card:hover {
+  background: #ff4d4d;
+  transform: translateY(-5px);
+}
+
+/* TEXT */
+.team-card p {
+  margin: 0;
+  font-weight: bold;
+}
+.scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  scroll-behavior: smooth;
+  padding: 10px;
+}
+
+.scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  min-width: 220px;
+  flex-shrink: 0; /* IMPORTANT */
+}
